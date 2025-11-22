@@ -63,7 +63,7 @@ Follow these steps to set up the pipeline locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/DevangT98/real-time-streaming-etl.git
+git clone[ https://github.com/pranaygosala21/real-time-streaming-etl)
 
 cd real-time-streaming-etl 
 ```
